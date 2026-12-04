@@ -18,4 +18,4 @@ Excel (formules, tableaux croisés dynamiques, segments, tableaux de bord), Powe
 
 ## Contact
 
-[issoufcoulibaly5719@gmail.com]
+issoufcoulibaly5719@gmail.com
